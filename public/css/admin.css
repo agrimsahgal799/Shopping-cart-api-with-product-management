@@ -1,0 +1,33 @@
+.icon-edit{
+  color:green;
+  padding-right: 10px;
+}
+.icon-delete{
+  color:red;
+}
+.wrapper{
+  max-width: 450px;
+  margin:0px auto
+}
+.logout-btn{
+  text-decoration: none;
+  font-size: 16px;
+  line-height: 15px;
+  padding-bottom: 10px;
+}
+.sku-input{
+  pointer-events: none;
+  background-color: #F8F9FA;
+}
+.viewUser{
+  cursor: pointer;
+}
+.form-label{
+  font-weight: 600;
+}
+.fw-600{
+  font-weight: 600;
+}
+.navbar-nav .nav-item .nav-link{
+  display: inline-block;
+}
